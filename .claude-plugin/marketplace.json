@@ -1,0 +1,21 @@
+{
+  "name": "kargul-dashboard-style",
+  "owner": {
+    "name": "Legit Design Studio"
+  },
+  "metadata": {
+    "description": "Clean, dense, hairline-bordered dashboard UI style skill for Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "kargul-dashboard-style",
+      "description": "Design and restyle SaaS dashboards, admin panels, tables, kanban boards, settings screens and modals in a calm, dense, hairline-bordered product-UI style",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/kargul-dashboard-style"
+      ]
+    }
+  ]
+}
