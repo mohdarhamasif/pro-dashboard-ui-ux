@@ -1,19 +1,19 @@
 ---
-name: kargul-dashboard-style
-description: Design and restyle SaaS dashboards, admin panels, data tables, kanban boards, settings screens, modals and sidebars in the clean, dense, hairline-bordered product-UI style of Marcel Kargul's studio (kargul.studio), as seen in his "315 shots" product design thread. Use this skill whenever the user wants a dashboard, HRMS, CRM, admin or internal-tool UI designed, restyled, or reviewed in Figma, Framer, Webflow or code, or says "Marcel Kargul style", "Kargul dashboard", "restyle after Marcel", "clean modern SaaS dashboard", or asks to make a product UI feel polished, calm and premium, even if they don't name the style.
+name: pro-dashboard-ui-ux
+description: Design and restyle SaaS dashboards, admin panels, data tables, kanban boards, settings screens, modals and sidebars in a clean, dense, hairline-bordered product-UI style. Use this skill whenever the user wants a dashboard, HRMS, CRM, admin or internal-tool UI designed, restyled, or reviewed in Figma, Framer, Webflow or code, or says "Pro Dashboard", "pro dashboard UI", "clean modern SaaS dashboard", or asks to make a product UI feel polished, calm and premium, even if they don't name the style.
 ---
 
-# Kargul Dashboard Style
+# Pro Dashboard UI/UX
 
-A working style guide distilled from Marcel Kargul's product design thread (about ten shots reviewed
-closely: a kanban issues board, a spreadsheet-style finance model, an app marketplace, a macro editor
-modal, an ML run viewer, a community chat, a sound-design workspace, and three mobile apps).
+A working style guide for professional product UI, distilled from close study of real dashboard and
+app screens: a kanban issues board, a spreadsheet-style finance model, an app marketplace, a macro
+editor modal, an ML run viewer, a community chat, a sound-design workspace, and mobile apps.
 
-It is a *style*, not a template. Copy the principles, proportions and component behavior. Never copy
-his clients' branding, logos, copy or exact layouts.
+It is a *style*, not a template. Apply the principles, proportions and component behavior. Never copy
+another product's branding, logos, copy or exact layouts.
 
 > Values in `references/tokens.md` were estimated by eye from screenshots. Before shipping, sample
-> real colors and sizes from the user's own file or the original shots and update the tokens.
+> real colors and sizes from the user's own file and update the tokens.
 
 ## The style in one paragraph
 
@@ -27,7 +27,7 @@ compact *between* them. The result looks expensive because nothing shouts.
 ## Workflow
 
 1. **Establish the screen's job.** What decision or action does this page serve? Name the one primary
-   action. (Marcel's shots always have one obvious next click: Add data, Publish, Update, Install.)
+   action. (There should always be one obvious next click: Add data, Publish, Update, Install.)
 2. **Pick the mode.** Light is default for collaboration, HR and community tools; dark suits data
    modeling, dev and analytics tools. Don't mix modes within one screen. Dark mode is a full
    re-token, not an inversion.
@@ -81,5 +81,5 @@ estimated and need sampling.
 |---|---|
 | `references/tokens.md` | Setting up color, type, spacing, radius, border, shadow, light and dark |
 | `references/components.md` | Building or restyling sidebar, top bar, tabs, cards, kanban, tables, chips, modals, forms |
-| `references/screens.md` | Choosing a layout pattern; seeing what each observed shot demonstrates |
+| `references/screens.md` | Choosing a layout pattern; seeing what each screen type demonstrates |
 | `references/review-checklist.md` | Final polish and QA pass |

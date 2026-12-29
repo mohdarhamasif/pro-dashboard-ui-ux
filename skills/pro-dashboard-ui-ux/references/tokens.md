@@ -48,7 +48,7 @@ Accent logic: one accent per product. Don't use both orange and blue as primarie
 - Component inner padding 12-16; gap between cards 12-16; page padding 24-32.
 - Sidebar width 220-260 (collapsible to a 64px icon rail). Top bar height 48-56.
 - Row heights: nav item 32-36, table row 40-48, kanban card about 88-100.
-- The thread's core lesson: spacing consistency matters more than any other choice. Same padding
+- The core lesson: spacing consistency matters more than any other choice. Same padding
   inside every card, same gap between every card.
 
 ## Radius, border, shadow

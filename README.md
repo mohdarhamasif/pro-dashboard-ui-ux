@@ -1,18 +1,17 @@
-# Kargul Dashboard Style: a dashboard UI skill for Claude
+# Pro Dashboard UI/UX: a dashboard design skill for Claude
 
 A Claude skill for designing, restyling and reviewing SaaS dashboards, admin panels, data tables,
 kanban boards, settings screens, modals and sidebars. The style is calm, dense and quiet: 1px
 hairline borders instead of shadows, small consistent type, one accent color, and tinted status pills.
 
-Put together by [Legit Design Studio](https://x.com/m_arhamasif) from studying product design shots
-shared publicly by Marcel Kargul ([kargul.studio](https://kargul.studio)).
+Put together by [Legit Design Studio](https://x.com/m_arhamasif).
 
 ## Example prompts
 
 ```
-Restyle this HRMS dashboard in the Kargul dashboard style. [Figma link or screenshot]
+Restyle this HRMS dashboard in the Pro Dashboard style. [Figma link or screenshot]
 Design a CRM pipeline board with a sidebar, filters and card drag states.
-Review this admin panel against the Kargul checklist and list what to fix.
+Review this admin panel against the Pro Dashboard checklist and list what to fix.
 ```
 
 ## Install
@@ -20,21 +19,21 @@ Review this admin panel against the Kargul checklist and list what to fix.
 ### Claude Code
 
 ```
-/plugin marketplace add mohdarhamasif/kargul-dashboard-style
-/plugin install kargul-dashboard-style@kargul-dashboard-style
+/plugin marketplace add mohdarhamasif/pro-dashboard-ui-ux
+/plugin install pro-dashboard-ui-ux@pro-dashboard-ui-ux
 ```
 
 Or copy it in as a personal skill:
 
 ```bash
-git clone https://github.com/mohdarhamasif/kargul-dashboard-style.git
+git clone https://github.com/mohdarhamasif/pro-dashboard-ui-ux.git
 mkdir -p ~/.claude/skills
-cp -r kargul-dashboard-style/skills/kargul-dashboard-style ~/.claude/skills/
+cp -r pro-dashboard-ui-ux/skills/pro-dashboard-ui-ux ~/.claude/skills/
 ```
 
 ### Claude app
 
-Zip the `skills/kargul-dashboard-style` folder and upload it as a custom skill. Anthropic's guide:
+Zip the `skills/pro-dashboard-ui-ux` folder and upload it as a custom skill. Anthropic's guide:
 [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
 
 ## What's inside
@@ -49,8 +48,6 @@ Zip the `skills/kargul-dashboard-style` folder and upload it as a custom skill. 
 
 Token values were estimated by eye from screenshots. Sample real values before you ship.
 
-## Credit
+## License
 
-This is an independent project. It is **not affiliated with or endorsed by** Marcel Kargul or his
-studio. It describes a visual style in original wording and contains none of his images, client
-branding or layouts. Use it to learn the principles, not to copy his work.
+[MIT](LICENSE) © 2026 Legit Design Studio LLC.

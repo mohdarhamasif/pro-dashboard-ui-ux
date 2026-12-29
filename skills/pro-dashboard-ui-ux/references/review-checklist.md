@@ -23,5 +23,5 @@
 - [ ] Inputs have persistent labels and helper text.
 
 **Fidelity**
-- [ ] Style reproduced, not any client's branding, copy or layout.
+- [ ] Style reproduced, not any other product's branding, copy or layout.
 - [ ] Estimated token values replaced with sampled values.
